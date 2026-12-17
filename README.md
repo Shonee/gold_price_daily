@@ -1,6 +1,6 @@
 # 🥇 今日金价 Daily Gold Price
 
-> 数据更新时间：**2026-12-16 19:58:43 (北京时间)** （由 GitHub Action 定时自动生成）
+> 数据更新时间：**2026-12-17 14:45:15 (北京时间)** （由 GitHub Action 定时自动生成）
 
 数据来源：新浪财经 · 金价网 · 金投网 · 大水贝 · 雅虎财经 · 东方财富（仅供参考，不构成投资建议）
 
@@ -8,66 +8,66 @@
 
 | 金店名称 | 黄金零售价 | 更新时间 |
 | :-- | :--: | :--: |
-| [周大福](https://cngoldprice.com/brand/chow-tai-fook/today-gold-price) | 1113.0 | 2026-12-16 |
-| [六福珠宝](https://cngoldprice.com/brand/luk-fook/today-gold-price) | 1110.0 | 2026-12-16 |
-| [菜百首饰](https://cngoldprice.com/brand/cb/today-gold-price) | 1095.0 | 2026-12-16 |
-| [金至尊](https://cngoldprice.com/brand/3dgold/today-gold-price) | 1110.0 | 2026-12-16 |
-| [老凤祥](https://cngoldprice.com/brand/lao-feng-xiang/today-gold-price) | 1115.0 | 2026-12-16 |
-| [周生生](https://cngoldprice.com/brand/chow-sang-sang/today-gold-price) | 1112.0 | 2026-12-16 |
-| [老庙黄金](https://cngoldprice.com/brand/lao-miao-gold/today-gold-price) | 1112.0 | 2026-12-16 |
-| [中国黄金](https://cngoldprice.com/brand/china-gold/today-gold-price) | 1097.0 | 2026-12-16 |
-| [水贝黄金](https://m.cngold.org/quote/gjs/swhj_shuibei.html) | 945.0 | 2026-12-16 |
+| [周大福](https://cngoldprice.com/brand/chow-tai-fook/today-gold-price) | 1113.0 | 2026-12-17 |
+| [六福珠宝](https://cngoldprice.com/brand/luk-fook/today-gold-price) | 1110.0 | 2026-12-17 |
+| [菜百首饰](https://cngoldprice.com/brand/cb/today-gold-price) | 1095.0 | 2026-12-17 |
+| [金至尊](https://cngoldprice.com/brand/3dgold/today-gold-price) | 1110.0 | 2026-12-17 |
+| [老凤祥](https://cngoldprice.com/brand/lao-feng-xiang/today-gold-price) | 1109.0 | 2026-12-17 |
+| [周生生](https://cngoldprice.com/brand/chow-sang-sang/today-gold-price) | 1108.0 | 2026-12-17 |
+| [老庙黄金](https://cngoldprice.com/brand/lao-miao-gold/today-gold-price) | 1105.0 | 2026-12-17 |
+| [中国黄金](https://cngoldprice.com/brand/china-gold/today-gold-price) | 1091.0 | 2026-12-17 |
+| [水贝黄金](https://m.cngold.org/quote/gjs/swhj_shuibei.html) | 796.0 | 2026-12-17 |
 
 ## 国际金价（[更多](https://www.cngold.org/quote/)）
 
 | 名称 | 最新价 | 涨跌 | 开盘 | 昨收 | 买价 | 卖价 | 最高 | 最低 | 报价时间 |
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| [现货黄金](https://hk.finance.yahoo.com/quote/GC%3DF/) <sub>美元/盎司</sub> | 3657.27<br><sub>≈789.2元/克</sub> | -46.05 🔻 (-1.24%) | 3703.63 | 3703.32 | 3657.27 | 3657.62 | 3706.06 | 3648.29 | 2026-12-16 19:58:00 |
-| [现货白银](https://hk.finance.yahoo.com/quote/SI%3DF/) <sub>美元/盎司</sub> | 42.02<br><sub>≈9.07元/克</sub> | -0.74 🔻 (-1.73%) | 42.7 | 42.76 | 42.02 | 42.07 | 42.83 | 41.77 | 2026-12-16 19:58:00 |
+| [现货黄金](https://hk.finance.yahoo.com/quote/GC%3DF/) <sub>美元/盎司</sub> | 3681.25<br><sub>≈794.61元/克</sub> | 23.25 🔺 (0.64%) | 3659.0 | 3658.0 | 3681.25 | 3681.6 | 3685.23 | 3652.91 | 2026-12-17 14:45:00 |
+| [现货白银](https://hk.finance.yahoo.com/quote/SI%3DF/) <sub>美元/盎司</sub> | 43.18<br><sub>≈9.32元/克</sub> | 0.81 🔺 (1.91%) | 42.43 | 42.37 | 43.18 | 43.23 | 43.27 | 42.31 | 2026-12-17 14:45:00 |
 
 ## 上海黄金交易所行情（[更多](https://www.cngold.org/img_date/shangjiaosuo.html)）
 
 | 名称 | 最新价 | 涨跌 | 开盘 | 昨收 | 买价 | 卖价 | 最高 | 最低 | 报价时间 |
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| [黄金T+D](https://www.cngold.org/gold_td/) <sub>元/克</sub> | 795.98 | -2.46 🔻 (-0.31%) | 794.61 | 798.44 | 795.51 | 795.99 | 803.0 | 791.39 | 2026-12-16 15:30:00 |
-| [白银T+D](https://ag.cngold.org/bytd/) <sub>元/千克</sub> | 10120.0 | -45.0 🔻 (-0.44%) | 10134.0 | 10165.0 | 10103.0 | 10119.0 | 10329.0 | 10007.0 | 2026-12-16 15:29:59 |
-| [黄金9999](https://www.cngold.org/img_date/shangjiaosuo.html) <sub>元/克</sub> | 795.9 | -2.56 🔻 (-0.32%) | 796.6 | 798.46 | 795.9 | 796.0 | 803.88 | 791.1 | 2026-12-16 15:29:56 |
-| [黄金9995](https://www.cngold.org/img_date/shangjiaosuo.html) <sub>元/克</sub> | 793.62 | 13.61 🔺 (1.74%) | 793.62 | 780.01 | 781.01 | 796.66 | 793.62 | 793.62 | 2026-12-16 15:29:39 |
-| [铂金Pt99.95](https://www.cngold.org/img_date/shangjiaosuo.html) <sub>元/克</sub> | 323.0 | 3.93 🔺 (1.23%) | 322.71 | 319.07 | 0.0 | 324.35 | 324.0 | 322.71 | 2026-12-16 15:24:01 |
-| [黄金Au100g](https://www.cngold.org/img_date/shangjiaosuo.html) <sub>元/克</sub> | 796.91 | -2.09 🔻 (-0.26%) | 799.0 | 799.0 | 794.5 | 796.5 | 799.0 | 794.0 | 2026-12-16 15:29:07 |
+| [黄金T+D](https://www.cngold.org/gold_td/) <sub>元/克</sub> | 795.64 | 0.17 🔺 (0.02%) | 790.5 | 795.47 | 795.43 | 795.61 | 796.36 | 781.8 | 2026-12-17 14:45:13 |
+| [白银T+D](https://ag.cngold.org/bytd/) <sub>元/千克</sub> | 10319.0 | 213.0 🔺 (2.11%) | 10024.0 | 10106.0 | 10319.0 | 10330.0 | 10350.0 | 9870.0 | 2026-12-17 14:45:13 |
+| [黄金9999](https://www.cngold.org/img_date/shangjiaosuo.html) <sub>元/克</sub> | 796.0 | 0.12 🔺 (0.02%) | 791.0 | 795.88 | 795.61 | 796.0 | 796.7 | 782.0 | 2026-12-17 14:45:07 |
+| [黄金9995](https://www.cngold.org/img_date/shangjiaosuo.html) <sub>元/克</sub> | 795.0 | 1.38 🔺 (0.17%) | 795.0 | 793.62 | 790.7 | 829.0 | 795.0 | 795.0 | 2026-12-17 14:42:54 |
+| [铂金Pt99.95](https://www.cngold.org/img_date/shangjiaosuo.html) <sub>元/克</sub> | 326.66 | 3.59 🔺 (1.11%) | 326.66 | 323.07 | 320.0 | 327.68 | 326.66 | 326.66 | 2026-12-17 14:29:43 |
+| [黄金Au100g](https://www.cngold.org/img_date/shangjiaosuo.html) <sub>元/克</sub> | 796.5 | 0.85 🔺 (0.11%) | 792.0 | 795.65 | 796.1 | 797.0 | 797.5 | 784.5 | 2026-12-17 14:45:05 |
 
 ## 上海期货交易所（[更多](https://www.cngold.org/img_date/gold_qh.html)）
 
 | 名称 | 最新价 | 涨跌 | 开盘 | 昨收 | 买价 | 卖价 | 最高 | 最低 | 报价时间 |
 | :-- | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
-| [黄金期货](https://www.cngold.org/qihuo/) <sub>元/克</sub> | 796.96 | 1.14 🔺 (0.14%) | 800.92 | 795.82 | 796.96 | 797.08 | 805.5 | 793.48 | 2026-12-16 15:00:00 |
-| [白银期货](https://ag.cngold.org/) <sub>元/千克</sub> | 10130.0 | 94.0 🔺 (0.94%) | 10174.0 | 10036.0 | 10129.0 | 10131.0 | 10344.0 | 10015.0 | 2026-12-16 15:00:00 |
+| [黄金期货](https://www.cngold.org/qihuo/) <sub>元/克</sub> | 797.62 | -0.66 🔻 (-0.08%) | 792.5 | 798.28 | 797.64 | 797.66 | 798.48 | 783.36 | 2026-12-17 14:45:15 |
+| [白银期货](https://ag.cngold.org/) <sub>元/千克</sub> | 10340.0 | 166.0 🔺 (1.63%) | 10080.0 | 10174.0 | 10338.0 | 10340.0 | 10365.0 | 9877.0 | 2026-12-17 14:45:15 |
 
 ## 国际实时行情图
 
 **国际金价**
 
-![国际金价](https://webquotepic.eastmoney.com/GetPic.aspx?nid=122.XAU&imageType=r&type=&unitWidth=-6&ef=&formatType=&AT=1&_d=2026-12-16)
+![国际金价](https://webquotepic.eastmoney.com/GetPic.aspx?nid=122.XAU&imageType=r&type=&unitWidth=-6&ef=&formatType=&AT=1&_d=2026-12-17)
 
 **国际银价**
 
-![国际银价](https://webquotepic.eastmoney.com/GetPic.aspx?nid=122.XAG&imageType=r&type=&unitWidth=-6&ef=&formatType=&AT=1&_d=2026-12-16)
+![国际银价](https://webquotepic.eastmoney.com/GetPic.aspx?nid=122.XAG&imageType=r&type=&unitWidth=-6&ef=&formatType=&AT=1&_d=2026-12-17)
 
 **上海金**
 
-![上海金](https://webquotepic.eastmoney.com/GetPic.aspx?nid=118.AU9999&imageType=r&type=&unitWidth=-6&ef=&formatType=&AT=1&_d=2026-12-16)
+![上海金](https://webquotepic.eastmoney.com/GetPic.aspx?nid=118.AU9999&imageType=r&type=&unitWidth=-6&ef=&formatType=&AT=1&_d=2026-12-17)
 
 **上海银**
 
-![上海银](https://webquotepic.eastmoney.com/GetPic.aspx?nid=118.AG9999&imageType=r&type=&unitWidth=-6&ef=&formatType=&AT=1&_d=2026-12-16)
+![上海银](https://webquotepic.eastmoney.com/GetPic.aspx?nid=118.AG9999&imageType=r&type=&unitWidth=-6&ef=&formatType=&AT=1&_d=2026-12-17)
 
 **COMEX黄金**
 
-![COMEX黄金](https://webquotepic.eastmoney.com/GetPic.aspx?nid=113.GC00Y&imageType=r&type=&unitWidth=-6&ef=&formatType=&AT=1&_d=2026-12-16)
+![COMEX黄金](https://webquotepic.eastmoney.com/GetPic.aspx?nid=113.GC00Y&imageType=r&type=&unitWidth=-6&ef=&formatType=&AT=1&_d=2026-12-17)
 
 **COMEX白银**
 
-![COMEX白银](https://webquotepic.eastmoney.com/GetPic.aspx?nid=113.SI00Y&imageType=r&type=&unitWidth=-6&ef=&formatType=&AT=1&_d=2026-12-16)
+![COMEX白银](https://webquotepic.eastmoney.com/GetPic.aspx?nid=113.SI00Y&imageType=r&type=&unitWidth=-6&ef=&formatType=&AT=1&_d=2026-12-17)
 
 ---
 
